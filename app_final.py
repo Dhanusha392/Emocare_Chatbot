@@ -16,7 +16,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # 🔐 API setup
-API_KEY = "1aa96f10-213f-4e95-aa45-69fd07fe4a48"
+API_KEY = "YOUR_SAMBANOVA_API_KEY"
 CHAT_API_URL = "https://api.sambanova.ai/v1/chat/completions"
 EMOTION_API_URL = "https://api.sambanova.ai/v1/emotion"  
 HEADERS = {
@@ -492,4 +492,5 @@ def user_charts():
         conn.close()
         
 if __name__ == '__main__':
+
     app.run(debug=True)
